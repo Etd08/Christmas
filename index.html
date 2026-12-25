@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>Merry Christmas!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="doodle">✳ · ˚ ✧ · ✳</div>
+            <h1>Merry Christmas!</h1>
+            <p>made with Google Flow</p>
+        </header>
+
+        <section class="video-section">
+
+            <div class="loader" id="loader">
+                <pre class="loading-art">
+    /\_/\
+    ( o.o )
+    > ^ <
+                </pre>
+
+                <h2>Hold on a little...</h2>
+                <p id="loadingText">Preparing your surprise...</p>
+
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+
+                <button id="retryBtn" class="retry-btn" hidden>
+                    Tap to play...
+                </button>
+            </div>
+
+            <video
+                id="christmasVideo"
+                src="Christmas.mp4"
+                playsinline
+                webkit-playsinline
+                loop
+                preload="auto">
+            </video>
+
+        </section>
+
+        <button id="soundBtn" class="sound-btn" disabled>
+            ♫ Turn sound on
+        </button>
+
+        <div class="caption">
+            <span>⋆｡°✩</span>
+            <p>A tiny moment of Christmas magic</p>
+            <span>✩°｡⋆</span>
+        </div>
+
+        <a href="Christmas.mp4"
+           download="Christmas.mp4"
+           class="download-btn">
+            ↓ &nbsp; Download the video
+        </a>
+
+        <footer>
+            <pre>
+  /\_/\                   
+ ( o.o )  Merry Christmas!
+  > ^ <                   
+            </pre>
+            <p>Made by Tanmay...</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
